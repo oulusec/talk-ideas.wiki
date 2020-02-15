@@ -7,3 +7,5 @@ Ideas:
 - Information filter for apktool parsing log stream
   * What classes are less interesting...and which more
   * What general capabilities (crypto etc.) seem to be present, simple keyword scan might go a long way
+- cincan
+  * based on Disobey workshop, could be cool to get a showcase :-)
